@@ -1,0 +1,5 @@
+{
+  "name": "Trifold Bitruvius Walker",
+  "description": "A physics-based skeletal rig engine with interactive joint constraints and real-time physics parameters.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+:root {
+  --bg: #f4eddc;
+  --panel: rgba(255, 252, 244, 0.92);
+  --ink: #191814;
+  --grid: rgba(25, 24, 20, 0.12);
+  --core: #8b877f;
+  --lime: #bfdc17;
+  --violet: #7f77dd;
+  --border: rgba(25, 24, 20, 0.18);
+  --shadow: 0 18px 44px rgba(25, 24, 20, 0.16);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: var(--font-mono);
+  color: var(--ink);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.grid-line {
+  stroke: var(--grid);
+  stroke-width: 0.8;
+  stroke-dasharray: 5 7;
+}
+
+.guide-label {
+  font-size: 10px;
+  fill: rgba(25, 24, 20, 0.5);
+}
+
+.core-fill {
+  fill: rgba(139, 135, 127, 0.16);
+  stroke: var(--core);
+  stroke-width: 1.6;
+}
+
+.left-fill {
+  fill: rgba(191, 220, 23, 0.18);
+  stroke: var(--lime);
+  stroke-width: 1.6;
+}
+
+.right-fill {
+  fill: rgba(127, 119, 221, 0.18);
+  stroke: var(--violet);
+  stroke-width: 1.6;
+}
+
+.joint-ghost-left,
+.joint-ghost-right,
+.joint-ghost-core {
+  fill-opacity: 0.06;
+  stroke-width: 0.9;
+  stroke-dasharray: 3 4;
+}
+
+.joint-ghost-left { fill: var(--lime); stroke: var(--lime); }
+.joint-ghost-right { fill: var(--violet); stroke: var(--violet); }
+.joint-ghost-core { fill: var(--core); stroke: var(--core); }
+
+.joint-solid-left,
+.joint-solid-right,
+.joint-solid-core {
+  fill: none;
+  stroke-width: 1.8;
+}
+
+.joint-solid-left { stroke: var(--lime); }
+.joint-solid-right { stroke: var(--violet); }
+.joint-solid-core { stroke: var(--core); }
+
+.socket-dot-left,
+.socket-dot-right,
+.root-dot {
+  stroke: none;
+}
+
+.socket-dot-left { fill: var(--lime); }
+.socket-dot-right { fill: var(--violet); }
+.root-dot { fill: var(--core); }
+
+.bone-label {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  pointer-events: none;
+}
+
+.bone-label.left { fill: var(--lime); }
+.bone-label.right { fill: var(--violet); }
+.bone-label.core { fill: var(--core); }
+
+input[type="range"] {
+  accent-color: var(--ink);
+}
+
+.drag-target {
+  cursor: grab;
+}
+
+.drag-target:active {
+  cursor: grabbing;
+}
